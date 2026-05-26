@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+.uv-cache/
+
+# uv
+.python-version
+uv.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Project
+reports/runs/
+*.log
+.env
+.env.local
+
+# MCP / Plugin runtime
+mcp/hf-tools/dist/
+mcp/hf-tools/*.egg-info/
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local notes (work in progress; not committed)
+docs/notes/scratch_*.md
